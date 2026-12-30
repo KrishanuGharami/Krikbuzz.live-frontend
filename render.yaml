@@ -1,0 +1,11 @@
+# Render Blueprint for the standalone frontend.
+services:
+  - type: web
+    name: krikbuzz-live-frontend
+    runtime: static
+    plan: free
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_PUBLIC_API_URL
+        sync: false

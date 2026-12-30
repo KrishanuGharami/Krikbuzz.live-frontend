@@ -1,0 +1,17 @@
+{
+  "name": "Krikbuzz Live",
+  "short_name": "Krikbuzz",
+  "description": "AI-Powered Live Cricket Match Centre (Simulated Demo)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070D17",
+  "theme_color": "#070D17",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
