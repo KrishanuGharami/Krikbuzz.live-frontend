@@ -18,6 +18,6 @@ Vite proxies `/api` and `/ws` to the local backend. To build the static site, ru
 
 ## Render deployment
 
-Deploy this repository as a Render Static Site with the included `render.yaml`. Set `VITE_PUBLIC_API_URL` to the backend's public origin, without a trailing slash, before the build. In the backend service, set `CORS_ORIGINS` to this site's exact origin.
+Deploy this repository as a Render Static Site with the included `render.yaml`. The blueprint installs from `package-lock.json`, builds the Vite app, and rewrites client-side routes to `index.html`. Set `VITE_PUBLIC_API_URL` to the backend's public origin, without a trailing slash, before the build. In the backend service, set `CORS_ORIGINS` to this site's exact origin.
 
 The API base URL is embedded at build time. Do not put database credentials, JWT secrets, admin passwords, or AI provider keys in this repository or in any `VITE_*` setting.
